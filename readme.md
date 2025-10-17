@@ -1,6 +1,3 @@
-Here’s a shorter and cleaner **README.md** version 👇
-
----
 
 # 🪙 Simple Blockchain in Java
 
